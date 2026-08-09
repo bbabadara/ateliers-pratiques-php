@@ -1,0 +1,336 @@
+Projet Fil Rouge : Application de Gestion d'une Bibliothèque Numérique
+Transition du PHP procédural vers la POO et une architecture inspirée de Laravel
+
+1. Contexte
+La bibliothèque municipale "Bibliothèque du Savoir" souhaite remplacer son système de gestion manuel par une application web permettant de gérer :
+les utilisateurs,
+les rôles,
+les livres,
+les catégories,
+les emprunts,
+les retours de livres.
+L'application devra être développée progressivement afin de passer d'une architecture PHP procédurale à une architecture orientée objet moderne, proche des principes utilisés dans les frameworks comme Laravel.
+
+2. Objectifs pédagogiques
+Ce projet a pour objectif d'apprendre progressivement :
+la programmation orientée objet ;
+l'encapsulation ;
+l'héritage ;
+le polymorphisme ;
+les interfaces ;
+les classes abstraites ;
+les namespaces ;
+l'autoloading ;
+les architectures en couches ;
+les repositories ;
+les services ;
+l'injection de dépendances ;
+le principe d'inversion de contrôle ;
+les bonnes pratiques architecturales.
+
+3. Description du système
+L'application doit permettre de gérer une bibliothèque comprenant :
+des utilisateurs ;
+des rôles ;
+des catégories ;
+des livres ;
+des emprunts.
+
+4. Gestion des rôles
+L'application comporte trois types d'utilisateurs :
+Rôle
+Description
+Administrateur
+Gère l'ensemble de l'application
+Bibliothécaire
+Gère les livres et les emprunts
+Lecteur
+Consulte et emprunte les livres
+
+
+5. Gestion des utilisateurs
+Pour chaque utilisateur, on doit enregistrer :
+Attribut
+Description
+id
+Identifiant
+nom
+Nom
+prenom
+Prénom
+email
+Adresse email
+password
+Mot de passe
+telephone
+Téléphone
+role
+Rôle
+dateCreation
+Date de création
+
+
+Fonctionnalités
+L'administrateur peut :
+créer un utilisateur ;
+modifier un utilisateur ;
+supprimer un utilisateur ;
+consulter la liste des utilisateurs ;
+rechercher un utilisateur.
+
+6. Gestion des catégories
+Une catégorie possède :
+Attribut
+Description
+id
+Identifiant
+libelle
+Nom de la catégorie
+description
+Description
+
+
+Fonctionnalités
+Le bibliothécaire peut :
+ajouter une catégorie ;
+modifier une catégorie ;
+supprimer une catégorie ;
+afficher toutes les catégories.
+
+7. Gestion des livres
+Un livre possède :
+Attribut
+Description
+id
+Identifiant
+isbn
+ISBN
+titre
+Titre
+auteur
+Auteur
+datePublication
+Date publication
+quantite
+Quantité disponible
+categorie
+Catégorie
+description
+Description
+disponible
+Disponibilité
+
+
+Fonctionnalités
+Le bibliothécaire peut :
+ajouter un livre ;
+modifier un livre ;
+supprimer un livre ;
+consulter les livres ;
+rechercher un livre ;
+filtrer par catégorie ;
+visualiser les livres disponibles ;
+visualiser les livres indisponibles.
+
+8. Gestion des emprunts
+Un emprunt possède :
+Attribut
+Description
+id
+Identifiant
+utilisateur
+Lecteur
+livre
+Livre
+dateEmprunt
+Date emprunt
+dateRetourPrevue
+Date retour prévue
+dateRetour
+Date retour effective
+statut
+En cours / Retourné
+
+
+Règles métier
+Un lecteur :
+ne peut pas emprunter plus de 3 livres ;
+ne peut pas emprunter un livre indisponible ;
+ne peut pas emprunter le même livre deux fois simultanément.
+Lors d'un emprunt :
+le stock du livre diminue automatiquement.
+Lors d'un retour :
+le stock du livre augmente automatiquement.
+
+9. Authentification
+L'application doit permettre :
+la connexion ;
+la déconnexion ;
+la gestion des sessions ;
+la gestion des rôles ;
+la protection des routes.
+
+10. Fonctionnalités attendues
+Administrateur
+Peut :
+gérer les utilisateurs ;
+gérer les rôles ;
+consulter les statistiques.
+
+Bibliothécaire
+Peut :
+gérer les catégories ;
+gérer les livres ;
+gérer les emprunts ;
+gérer les retours.
+
+Lecteur
+Peut :
+consulter les livres ;
+rechercher des livres ;
+emprunter des livres ;
+retourner des livres ;
+consulter son historique.
+
+11. Statistiques
+Le tableau de bord doit afficher :
+nombre total de livres ;
+nombre de livres disponibles ;
+nombre d'utilisateurs ;
+nombre d'emprunts en cours ;
+nombre d'emprunts retournés ;
+livres les plus empruntés ;
+lecteurs les plus actifs.
+
+12. Base de données
+Les tables minimales sont :
+roles
+    id
+    libelle
+
+users
+    id
+    nom
+    prenom
+    email
+    password
+    telephone
+    role_id
+
+categories
+    id
+    libelle
+    description
+
+books
+    id
+    isbn
+    titre
+    auteur
+    description
+    quantite
+    categorie_id
+
+borrows
+    id
+    user_id
+    book_id
+    date_emprunt
+    date_retour_prevue
+    date_retour
+    statut
+
+
+13. Architecture attendue à la fin du cours
+project/
+
+app/
+
+    Controllers/
+
+        AuthController.php
+        UserController.php
+        BookController.php
+        BorrowController.php
+
+    Models/
+
+        User.php
+        Book.php
+        Borrow.php
+        Category.php
+
+    Repositories/
+
+        UserRepository.php
+        BookRepository.php
+        BorrowRepository.php
+
+    Services/
+
+        AuthService.php
+        BorrowService.php
+        BookService.php
+
+    Interfaces/
+
+        UserRepositoryInterface.php
+        BookRepositoryInterface.php
+
+    Core/
+
+        Router.php
+        Container.php
+        Database.php
+
+    Exceptions/
+
+config/
+
+database/
+
+public/
+
+routes/
+
+views/
+
+vendor/
+
+
+14. Progression pédagogique du projet
+Le projet sera construit en 15 étapes :
+Étape
+Concept
+1
+Classes et objets
+2
+Constructeurs
+3
+Encapsulation
+4
+Héritage
+5
+Polymorphisme
+6
+Classes abstraites
+7
+Interfaces
+8
+Exceptions
+9
+Namespaces
+10
+Autoload
+11
+Repository
+12
+Service
+13
+Injection de dépendances
+14
+Container IoC
+15
+Architecture type Laravel
+
+

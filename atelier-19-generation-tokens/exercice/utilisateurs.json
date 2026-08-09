@@ -1,0 +1,10 @@
+{
+    "admin@exemple.fr": {
+        "nom": "Ana Martin",
+        "password": "$2y$10$EjyPt50IOhV9PSx122KKAOo4IsnxWNrJTEfajQ3H0SFAseOVyOCrG"
+    },
+    "lecteur@exemple.fr": {
+        "nom": "Léo Dubois",
+        "password": "$2y$10$FAR0OHdfLlGRt7WMRs6QdOOWOAV5USmh5s5UcQ5ma1naQn405J56m"
+    }
+}

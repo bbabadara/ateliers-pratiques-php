@@ -1,6 +1,6 @@
 # Cours PHP POO — De la procédural vers Laravel
 
-Progression pédagogique en **22 ateliers pratiques** pour apprendre la programmation orientée objet en PHP et aboutir à une architecture inspirée de Laravel, appliquée au thème de la **bibliothèque numérique** (`tp.txt`).
+Progression pédagogique en **24 ateliers pratiques** pour apprendre la programmation orientée objet en PHP, aboutir à une architecture inspirée de Laravel, puis passer au **vrai framework Laravel** (atelier 23, pédagogie active), appliquée au thème de la **bibliothèque numérique** (`tp.txt`).
 
 ## Prérequis
 
@@ -11,7 +11,7 @@ Progression pédagogique en **22 ateliers pratiques** pour apprendre la programm
 ## Comment utiliser ce cours
 
 1. Ouvrez le **portail** : `http://localhost/cours-php/index.php`
-2. Suivez les ateliers **dans l'ordre** (00 → 21)
+2. Suivez les ateliers **dans l'ordre** (00 → 23)
 3. Chaque atelier contient :
    - **`README.md`** : le rappel du concept, les explications et l'exercice guidé
    - **`exemples/`** : le code fonctionnel à exécuter dans le navigateur
@@ -44,6 +44,8 @@ Progression pédagogique en **22 ateliers pratiques** pour apprendre la programm
 | 19 | Génération de tokens | `random_bytes`, empreinte SHA-256, cookie sécurisé, « se souvenir de moi » |
 | 20 | Upload de fichiers | `$_FILES`, validation `finfo`, `move_uploaded_file` |
 | 21 | Cloudinary | stockage distant, signature SHA-1, envoi cURL, fallback local |
+| 22 | Routes web et API | pages HTML PHP + endpoints JSON + `fetch` JavaScript |
+| 23 | Laravel débutant → avancé | pédagogie active : Artisan, Blade, Eloquent, auth, rôles, services, Sanctum, tests |
 
 ## Projet final
 
@@ -66,3 +68,12 @@ cd api && php database/seed.php              # table api_tokens
 cd api && php -S localhost:8001 -t public public/index.php
 curl http://localhost:8001/api/books
 ```
+
+## Atelier 23 — Laravel (pédagogie active)
+
+Après l’architecture « maison », l’atelier `atelier-23-laravel-debutant-a-avance/` propose un parcours **débutant → avancé** (13 modules M00–M12) sur le même fil rouge :
+
+- défis avant solutions, checklists, journal d’apprentissage ;
+- CRUD Eloquent, auth, rôles, services d’emprunt, API Sanctum, tests ;
+- portail : `atelier-23-laravel-debutant-a-avance/exemples/index.php` ;
+- fiche enseignant : `FICHE-ENSEIGNANT.md`.

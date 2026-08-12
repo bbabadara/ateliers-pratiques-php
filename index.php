@@ -15,7 +15,7 @@ declare(strict_types=1);
         <div class="max-w-5xl mx-auto px-6 py-12">
             <p class="text-indigo-200 text-sm font-semibold uppercase tracking-wider">Cours de programmation orientée objet</p>
             <h1 class="text-3xl sm:text-4xl font-bold mt-2">PHP POO → Architecture type Laravel</h1>
-            <p class="mt-3 text-indigo-100">22 ateliers pratiques guidés sur le thème de la bibliothèque numérique, un projet final (application web) et une API REST. Chaque atelier = un concept, des exemples exécutables, un exercice à faire.</p>
+            <p class="mt-3 text-indigo-100">24 ateliers pratiques guidés sur le thème de la bibliothèque numérique, un projet final (application web), une API REST, puis un parcours Laravel (pédagogie active) du débutant à l’avancé. Chaque atelier = un concept, des exemples exécutables, un exercice à faire.</p>
         </div>
     </header>
 
@@ -47,6 +47,8 @@ declare(strict_types=1);
                 ['19', 'Génération tokens', 'random_bytes, empreinte SHA-256, cookie, se souvenir de moi'],
                 ['20', 'Upload de fichiers', '$_FILES, finfo, move_uploaded_file'],
                 ['21', 'Cloudinary', 'stockage distant, signature, cURL'],
+                ['22', 'Routes web et API', 'pages PHP + JSON + fetch JavaScript'],
+                ['23', 'Laravel débutant à avancé', 'pédagogie active : routes, Eloquent, auth, API Sanctum, tests'],
             ];
             foreach ($ateliers as [$num, $titre, $desc]) :
                 $href = file_exists("atelier-$num-" . slug($titre)) ? "atelier-$num-" . slug($titre) . "/exemples/index.php" : "#";

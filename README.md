@@ -77,3 +77,34 @@ Après l’architecture « maison », l’atelier `atelier-23-laravel-debutant-a
 - CRUD Eloquent, auth, rôles, services d’emprunt, API Sanctum, tests ;
 - portail : `atelier-23-laravel-debutant-a-avance/exemples/index.php` ;
 - fiche enseignant : `FICHE-ENSEIGNANT.md`.
+
+---
+
+## 🔗 Parcours et liens vers les autres cours
+
+Ce cours fait partie d'un ensemble de 6 supports pédagogiques disponibles dans le dossier parent `cours-php/`.
+
+| Cours | Dossier | Thème principal | Niveau |
+|-------|---------|-----------------|--------|
+| **PHP Fondamentaux** | `cours-php-fondamentaux/` | Syntaxe, console CLI, procédural, sessions, PDO, fichiers, sécurité, Single Page Application, MVC maison | Débutant → Intermédiaire |
+| **Java** | `cours-java/` | POO, architecture en couches, Spring Boot, MVC, JPA, API REST, Security | Intermédiaire → Avancé |
+| **Python** | `cours-python/` | POO, architecture en couches console, Flask, SQLAlchemy, API REST, Django | Intermédiaire → Avancé |
+| **UML** | `cours-uml/` | Cas d'utilisation, classes, séquences, activités, états, composants, déploiement (StarUML) | Conception |
+| **MERISE** | `cours-merise/` | MCD, MLD, MPD, MCT, MLT, MOT | Conception |
+
+### 🗺️ Parcours suggéré depuis ce cours
+
+1. **PHP Fondamentaux** — si vous souhaitez consolider les bases avant la POO avancée
+2. **Java** — pour approfondir la POO et découvrir Spring Boot
+3. **Python** — pour découvrir Flask et Django
+4. **UML / MERISE** — pour modéliser avant de coder (conception)
+
+### 🏗️ Projet interconnecté
+
+Un **projet transversal Médiathèque complète** assemble tous les cours :
+- API REST Java (Spring Boot)
+- Interface web PHP procédural (consomme l'API Java)
+- Scripts Python d'automatisation
+- Conception UML et MERISE
+
+Voir : `../projet-intercours/README.md`
